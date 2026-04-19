@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "gps_location": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["latitude", "longitude"]
+    },
+    "vehicles": {
+      "$vehicle_id": {
+        ".read": "auth != null",
+        ".write": true,
+        ".indexOn": ["timestamp"]
+      }
+    },
+    ".read": "auth != null",
+    ".write": "auth != null"
+  }
+}

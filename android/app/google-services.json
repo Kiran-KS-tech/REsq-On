@@ -1,0 +1,32 @@
+{
+  "project_info": {
+    "project_number": "246322838827",
+    "firebase_url": "https://resq-on-default-rtdb.firebaseio.com",
+    "project_id": "resq-on",
+    "storage_bucket": "resq-on.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246322838827:android:17b4ef4d2a42548818d96e",
+        "android_client_info": {
+          "package_name": "com.example.iot_accident_alert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpvZBOktlfLYVslwqFdx5e5nsBRe5bFo8"
+        }
+      ],
+
+
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
